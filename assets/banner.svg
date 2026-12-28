@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Wind over a blue mountain lake at dusk">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#04122e"/>
+      <stop offset="0.45" stop-color="#0a2a5e"/>
+      <stop offset="0.78" stop-color="#1450a0"/>
+      <stop offset="1" stop-color="#2a7fd4"/>
+    </linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b5fae"/>
+      <stop offset="0.35" stop-color="#0d3a78"/>
+      <stop offset="1" stop-color="#04122e"/>
+    </linearGradient>
+    <linearGradient id="ribbon1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7fd4ff" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#7fd4ff" stop-opacity="0.85"/>
+      <stop offset="0.7" stop-color="#bfeaff" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ribbon2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3fa9f5" stop-opacity="0"/>
+      <stop offset="0.4" stop-color="#3fa9f5" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#aee3ff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#eaf6ff" stop-opacity="0.9"/>
+      <stop offset="0.35" stop-color="#bfeaff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#bfeaff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="3.2"/>
+    </filter>
+    <filter id="softer" x="-20%" y="-80%" width="140%" height="260%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+  </defs>
+
+  <!-- sky -->
+  <rect x="0" y="0" width="1200" height="300" fill="url(#sky)"/>
+
+  <!-- stars -->
+  <g fill="#dff2ff">
+    <circle cx="70" cy="34" r="1.6" opacity="0.9"/>
+    <circle cx="150" cy="70" r="1.1" opacity="0.6"/>
+    <circle cx="235" cy="26" r="1.4" opacity="0.8"/>
+    <circle cx="330" cy="58" r="1" opacity="0.55"/>
+    <circle cx="420" cy="30" r="1.7" opacity="0.95"/>
+    <circle cx="505" cy="76" r="1.1" opacity="0.6"/>
+    <circle cx="590" cy="38" r="1.3" opacity="0.75"/>
+    <circle cx="672" cy="66" r="1" opacity="0.5"/>
+    <circle cx="748" cy="28" r="1.5" opacity="0.85"/>
+    <circle cx="835" cy="60" r="1.1" opacity="0.6"/>
+    <circle cx="1010" cy="36" r="1.4" opacity="0.8"/>
+    <circle cx="1095" cy="72" r="1" opacity="0.55"/>
+    <circle cx="1150" cy="30" r="1.6" opacity="0.9"/>
+    <circle cx="45" cy="105" r="1" opacity="0.45"/>
+    <circle cx="960" cy="95" r="1.2" opacity="0.6"/>
+  </g>
+
+  <!-- moon -->
+  <circle cx="925" cy="72" r="64" fill="url(#moonGlow)"/>
+  <circle cx="925" cy="72" r="21" fill="#f2f9ff"/>
+  <circle cx="917" cy="65" r="4" fill="#d8ecfa" opacity="0.8"/>
+  <circle cx="933" cy="80" r="3" fill="#d8ecfa" opacity="0.7"/>
+
+  <!-- far mountains -->
+  <path d="M0,196 L120,128 L215,172 L330,104 L445,168 L545,118 L650,170 L760,110 L865,166 L975,122 L1080,168 L1200,132 L1200,300 L0,300 Z"
+        fill="#0d3268" opacity="0.85"/>
+  <!-- snow caps -->
+  <g fill="#cfeaff" opacity="0.85">
+    <path d="M330,104 L352,118 L340,124 L330,116 L318,124 L308,117 Z"/>
+    <path d="M760,110 L781,123 L770,129 L760,121 L749,129 L739,122 Z"/>
+    <path d="M120,128 L138,139 L129,144 L120,137 L111,144 L103,138 Z"/>
+  </g>
+
+  <!-- near ridge -->
+  <path d="M0,228 L150,176 L285,214 L420,168 L560,216 L700,174 L845,218 L985,180 L1200,220 L1200,300 L0,300 Z"
+        fill="#07224d"/>
+
+  <!-- lake -->
+  <rect x="0" y="232" width="1200" height="68" fill="url(#lake)" opacity="0.92"/>
+  <!-- moonlight on water -->
+  <g stroke="#bfeaff" stroke-linecap="round" opacity="0.55">
+    <line x1="888" y1="242" x2="962" y2="242" stroke-width="2.4"/>
+    <line x1="900" y1="254" x2="950" y2="254" stroke-width="2"/>
+    <line x1="910" y1="266" x2="940" y2="266" stroke-width="1.7"/>
+    <line x1="918" y1="278" x2="934" y2="278" stroke-width="1.4"/>
+  </g>
+  <g stroke="#7fd4ff" stroke-linecap="round" opacity="0.28">
+    <line x1="120" y1="248" x2="300" y2="248" stroke-width="1.6"/>
+    <line x1="420" y1="262" x2="640" y2="262" stroke-width="1.6"/>
+    <line x1="180" y1="280" x2="430" y2="280" stroke-width="1.4"/>
+    <line x1="660" y1="286" x2="830" y2="286" stroke-width="1.4"/>
+  </g>
+
+  <!-- wind ribbons -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M-40,150 C220,84 420,196 660,128 C860,72 1030,150 1240,96"
+          stroke="url(#ribbon1)" stroke-width="7" filter="url(#soft)"/>
+    <path d="M-40,178 C260,118 470,214 720,152 C920,104 1060,176 1240,128"
+          stroke="url(#ribbon2)" stroke-width="5" filter="url(#soft)"/>
+    <path d="M-40,118 C200,58 400,150 620,96 C820,48 1000,116 1240,66"
+          stroke="url(#ribbon2)" stroke-width="3.4" filter="url(#softer)" opacity="0.8"/>
+    <path d="M-40,204 C300,150 520,232 780,182 C980,144 1090,204 1240,164"
+          stroke="url(#ribbon1)" stroke-width="2.6" filter="url(#soft)" opacity="0.65"/>
+    <!-- small swirl -->
+    <path d="M212,96 c26,-16 52,2 44,22 c-7,17 -34,16 -38,0 c-3,-12 12,-20 22,-12"
+          stroke="#bfeaff" stroke-width="3" filter="url(#soft)" opacity="0.8"/>
+    <path d="M985,150 c22,-13 44,2 37,18 c-6,14 -28,13 -32,0 c-2,-10 10,-16 18,-10"
+          stroke="#bfeaff" stroke-width="2.6" filter="url(#soft)" opacity="0.7"/>
+  </g>
+
+  <!-- drifting petals / sparks carried by wind -->
+  <g fill="#dff4ff">
+    <circle cx="300" cy="132" r="2.2" opacity="0.9"/>
+    <circle cx="470" cy="160" r="1.8" opacity="0.75"/>
+    <circle cx="640" cy="118" r="2.4" opacity="0.9"/>
+    <circle cx="805" cy="140" r="1.7" opacity="0.7"/>
+    <circle cx="150" cy="168" r="1.9" opacity="0.8"/>
+    <circle cx="1055" cy="122" r="2" opacity="0.85"/>
+  </g>
+</svg>
