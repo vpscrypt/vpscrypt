@@ -8,7 +8,7 @@ I build AI agents that live where people already are — Telegram.
 
 ## Flagship project
 
-### [telegram-agent-chat](https://github.com/vpscrypt/telegram-agent-chat)
+### [telegram-muse-cf-bridge](https://github.com/vpscrypt/telegram-muse-cf-bridge)
 A production-grade Telegram Mini App chat for AI agents on a single
 Cloudflare Worker: passwordless `initData` auth, WebSocket streaming
 with replay after mobile disconnects, semantic search (Vectorize),
