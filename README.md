@@ -2,7 +2,7 @@
 
 # Hi, I'm Ali 👋
 
-**You dream it, I make it.**
+**Working with AI, inspired by everything, create anything.**
 
 I build AI agents that live where people already are — Telegram.
 
